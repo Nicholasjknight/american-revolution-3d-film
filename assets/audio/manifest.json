@@ -1,0 +1,98 @@
+{
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-4%",
+  "pitch": "-2Hz",
+  "totalDuration": 353.777,
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "lexington-concord",
+      "title": "The Spark at Lexington & Concord",
+      "date": "April 1775",
+      "file": "assets/audio/ch01.mp3",
+      "duration": 36.049,
+      "bytes": 577244
+    },
+    {
+      "id": 2,
+      "slug": "bunker-hill-boston",
+      "title": "Bunker Hill & The Siege of Boston",
+      "date": "June 1775 \u2013 March 1776",
+      "file": "assets/audio/ch02.mp3",
+      "duration": 35.474,
+      "bytes": 568049
+    },
+    {
+      "id": 3,
+      "slug": "new-york-retreat",
+      "title": "The Empire Strikes: New York & Retreat",
+      "date": "July \u2013 November 1776",
+      "file": "assets/audio/ch03.mp3",
+      "duration": 33.176,
+      "bytes": 531269
+    },
+    {
+      "id": 4,
+      "slug": "trenton-princeton",
+      "title": "Crossing the Delaware: Trenton & Princeton",
+      "date": "December 1776 \u2013 January 1777",
+      "file": "assets/audio/ch04.mp3",
+      "duration": 35.109,
+      "bytes": 562198
+    },
+    {
+      "id": 5,
+      "slug": "saratoga",
+      "title": "Saratoga: The Turning Point",
+      "date": "June \u2013 October 1777",
+      "file": "assets/audio/ch05.mp3",
+      "duration": 35.866,
+      "bytes": 574318
+    },
+    {
+      "id": 6,
+      "slug": "valley-forge",
+      "title": "Valley Forge & The Forge of an Army",
+      "date": "December 1777 \u2013 June 1778",
+      "file": "assets/audio/ch06.mp3",
+      "duration": 34.978,
+      "bytes": 560108
+    },
+    {
+      "id": 7,
+      "slug": "france-global-war",
+      "title": "France Enters & The Global War",
+      "date": "1778 \u2013 1780",
+      "file": "assets/audio/ch07.mp3",
+      "duration": 36.728,
+      "bytes": 588111
+    },
+    {
+      "id": 8,
+      "slug": "war-in-the-south",
+      "title": "War in the South: Cowpens & Guilford",
+      "date": "May 1780 \u2013 March 1781",
+      "file": "assets/audio/ch08.mp3",
+      "duration": 35.213,
+      "bytes": 563870
+    },
+    {
+      "id": 9,
+      "slug": "yorktown",
+      "title": "The Trap at Yorktown",
+      "date": "August \u2013 October 1781",
+      "file": "assets/audio/ch09.mp3",
+      "duration": 36.833,
+      "bytes": 589783
+    },
+    {
+      "id": 10,
+      "slug": "treaty-of-paris",
+      "title": "Independence Won: Treaty of Paris",
+      "date": "1782 \u2013 September 1783",
+      "file": "assets/audio/ch10.mp3",
+      "duration": 34.351,
+      "bytes": 550077
+    }
+  ]
+}
